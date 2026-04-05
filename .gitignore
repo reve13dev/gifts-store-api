@@ -1,0 +1,39 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Bundler
+/.bundle/
+/vendor/bundle
+
+# Vendored gems accidentally checked in under project root (use bundle install on deploy)
+/gems/
+/specifications/
+/build_info/
+/extensions/
+/plugins/
+/cache/
+
+# Logs and temp
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+
+# Storage (local uploads / sqlite dev DBs under storage)
+/storage/*
+!/storage/.keep
+/tmp/storage/*
+!/tmp/storage/.keep
+
+# Credentials
+/config/master.key
+/config/credentials/*.key
+
+# Env
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+*.swp
+.DS_Store

@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Start the Rails API (recommended). Uses Bundler so the correct Puma/Rails versions run.
+#
+# Usage:
+#   ./bin/server
+#   PORT=4000 ./bin/server
+#
+# Do not run bare `puma` without bundle exec (gem not found).
+# Do not run `puma -p 3000 127.0.0.1` — the last token is a *rackup file* path, not a bind address.
+set -e
+cd "$(dirname "$0")/.."
+exec bundle exec rails server -p "${PORT:-3000}" "$@"
